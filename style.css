@@ -1,0 +1,56 @@
+body {
+    font-family: 'Franklin Gothic Medium', sans-serif; /* Font family */
+    font-size: 20px; /* O tamanho da fonte principal<p></p> tag  */
+    background-color: #000000; /* A cor do plano de fundo da página */
+    color: #a2e2ff; /* A cor do texto */ 
+}
+h1 {
+    
+    font-size: 30px; /* A cor da fonte do cabeçalho */
+    font-family:'Times New Roman', serif sans-serif; /* A font usada no cabeçalho*/
+    text-shadow: 0 0 10px #7bd1cd;
+}
+img {
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+button {
+    animation: color-change 3s infinite;
+    background-color: #7bd1cd;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #a2e2ff;
+    transform: scale(1.05);
+}
+
+@keyframes color-change {
+  0%   { color: #a2e2ff; }
+  50%  { color: rgb(255, 255, 255); }
+  100% { color: rgb(145, 145, 214); }
+}
+#ww_8d6aa490411dd {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transform: scale(0.8);
+}
+#relogio {
+    font-size: 20px;
+    font-family: 'Arial';
+    color:#ffffff;
+    background-color:#7bd1cd;
+    padding: 15px;
+    border-radius: 15px;
+    display: inline-block;
+    transform: scale(0.8);
+}
